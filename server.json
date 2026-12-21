@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "studio.tournament/tournaments",
+  "title": "TournamentStudio",
+  "description": "Tournament software for brackets, registrations, schedules, live scoring, judging and standings.",
+  "version": "1.0.0",
+  "websiteUrl": "https://tournament.studio/integrations/mcp",
+  "icons": [
+    {
+      "src": "https://tournament.studio/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://tournament.studio/mcp"
+    }
+  ]
+}

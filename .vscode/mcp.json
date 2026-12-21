@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "tournamentstudio": {
+      "type": "http",
+      "url": "https://tournament.studio/mcp"
+    }
+  }
+}
