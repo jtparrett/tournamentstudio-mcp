@@ -1,4 +1,6 @@
 # TournamentStudio MCP server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-jtparrett-tournamentstudio-mcp-2b80fe9c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-jtparrett-tournamentstudio-mcp-2b80fe9c)
+
 
 Run a tournament from your AI assistant. Plan a schedule, open registration, seed a bracket, record results and share live standings. Changes appear in the same events you manage on [TournamentStudio](https://tournament.studio).
 
